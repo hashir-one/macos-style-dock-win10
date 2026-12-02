@@ -5,6 +5,13 @@ Hides the native Windows 10 taskbar (`Shell_TrayWnd` and secondary taskbars) and
 
 Ported from and inspired by Zach Vaughn's Windows 11 [MacOS Style Dock](https://github.com/zachvdev/MacOS-Style-Dock) (`macos-style-dock`, GPL-3.0).
 
+## Screenshots
+![Floating macOS-style dock on Windows 10](./screenshots/dock-desktop.jpg)
+
+![Grouped Preview Shelf above the dock](./screenshots/dock-preview-shelf.jpg)
+
+![Icon magnification, label tooltip, and Preview Shelf](./screenshots/dock-magnify-preview.jpg)
+
 ## Features
 - **Dock Only**: Hides the stock Windows 10 taskbar and renders a floating dock on each monitor. *(Note: this also hides the Start button, notification-area tray icons, and clock — use `Win`, `Win+A`, or `Win+B` to access them.)*
 - **Translucent Glass & macOS Border**: Configurable light/dark/system/custom backdrop opacity (with an optional **Raise Low Opacity for Readability** lift, since Windows 10 layered windows do not support behind-window DWM blur), macOS inner edge glow, highlight/shadow rim, or custom border colors.
