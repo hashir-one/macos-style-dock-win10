@@ -12,6 +12,10 @@ Ported from and inspired by Zach Vaughn's Windows 11 [MacOS Style Dock](https://
 
 ![Icon magnification, label tooltip, and Preview Shelf](./screenshots/dock-magnify-preview.jpg)
 
+![Integrated Power Module in Glass Cards layout](./screenshots/dock-power-cards.jpg)
+
+![Integrated Power Module in macOS Popover Menu layout](./screenshots/dock-power-popover.jpg)
+
 ## Features
 - **Dock Only**: Hides the stock Windows 10 taskbar and renders a floating dock on each monitor. *(Note: this also hides the Start button, notification-area tray icons, and clock — use `Win`, `Win+A`, or `Win+B` to access them.)*
 - **Translucent Glass & macOS Border**: Configurable light/dark/system/custom backdrop opacity (with an optional **Raise Low Opacity for Readability** lift, since Windows 10 layered windows do not support behind-window DWM blur), macOS inner edge glow, highlight/shadow rim, or custom border colors.
